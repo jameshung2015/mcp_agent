@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "github-stars": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/path/to/mcp_agent",
+        "run",
+        "python",
+        "-m",
+        "github_stars_mcp"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "your_github_token_here"
+      }
+    }
+  }
+}
